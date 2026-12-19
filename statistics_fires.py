@@ -5,9 +5,14 @@ Created on Wed Nov 21 18:08:33 2018
 @author: nemo_
 """
 
-import numpy as np
+import os
+
 import matplotlib.pyplot as plt
+import numpy as np
 import pandas as pd
+
+os.makedirs("output", exist_ok=True)
+
 #L=30 #input L
 #N=L*L 
 
@@ -197,7 +202,7 @@ inf = {"times":times,
 #print(fractions)
 
 sm = pd.DataFrame.from_dict(inf)
-sm.to_csv("fdata.csv", sep='\t', encoding='utf-8')
+sm.to_csv("output/fdata.csv", sep='\t', encoding='utf-8')
 
 #for x in inf:
  #   plt.plot(ps, inf[x], label=x)
@@ -223,4 +228,4 @@ titl = "Size "+str(L)+", times "+str(t)+", probability step "+str(p)
 plt.suptitle('{}'.format(titl))
 name = "L"+str(L)+"t"+str(t)+"p"+str(p)
 #plt.tight_layout()
-plt.savefig('{}.jpg'.format(name), dpi=200)
+plt.savefig('output/{}.jpg'.format(name), dpi=200)

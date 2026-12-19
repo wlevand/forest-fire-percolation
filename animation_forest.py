@@ -1,10 +1,10 @@
-
+import os
 
 import matplotlib.pyplot as plt
-from matplotlib import colors
 import numpy as np
-import matplotlib.animation as animation
+from matplotlib import animation, colors
 
+os.makedirs("output", exist_ok=True)
 
 #generate latice pp - probability of a tree
 def gener_forest(L, p):
@@ -219,8 +219,8 @@ def animate_fire(size, prob):
     #animation
     ani = animation.ArtistAnimation(fig, imgs, interval=150, blit=True,repeat_delay=1000)
     name = str(str(size)+"_"+str(prob))
-    ani.save('fire{}.mp4'.format(name), fps=15,dpi=200, extra_args=['-vcodec', 'libx264'])
-    ani.save('fire{}.gif'.format(name), dpi=200, writer='imagemagick')
+    ani.save('output/fire{}.mp4'.format(name), fps=15,dpi=200, extra_args=['-vcodec', 'libx264'])
+    ani.save('output/fire{}.gif'.format(name), dpi=200, writer='imagemagick')
     return
 
 animate_fire(size, prob)
