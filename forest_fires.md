@@ -38,4 +38,4 @@ Output:
 L100t10p0.01.jpg
 fdata.csv
 
-![alt text](L100t10p0.01.jpg)
+![Results for a 100 × 100 forest](original_outputs/L100t10p0.01.jpg)
