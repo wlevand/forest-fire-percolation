@@ -1,5 +1,14 @@
 # Forest fire percolation
 
+This is a Master's course project: A Python simulation of a forest fire, used to study percolation.
+
+## Background
+
+I made this project in 2018 for the course "Selected Topics in General and Quantum Physics" (Вибрані розділи загальної та квантової фізики). I was in the first year of the Master's program in Chemistry and Nanomaterials at the Institute of High Technologies, Taras Shevchenko National University of Kyiv.
+
+The task is [Exercise 2](https://ethz.ch/content/dam/ethz/special-interest/baug/ifb/ifb-dam/homepage-IfB/Education/bsc_courses/bsc-intro-comphys/documents/ex02.pdf) from the ETH Zurich course "Introduction to Computational Physics" (402-0809-00L, autumn 2018, Prof. Hans J. Herrmann).
+
+
 ## Installation
 
 Requirements:
