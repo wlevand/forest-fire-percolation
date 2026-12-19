@@ -70,5 +70,6 @@ All new files are saved in `output/`.
 ## Results
 
 ![Forest fire animation](original_outputs/fire100_0.47.gif)
+
 More results from 2018 are in [forest_fires.md](forest_fires.md).
 
