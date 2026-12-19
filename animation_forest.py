@@ -137,7 +137,9 @@ def gener_burn_1t(L, p):
 def fire_anim(forest, L):
     #anim settings
     cmap = colors.ListedColormap(['white', 'green', 'red', 'black'])
-    bounds=[1, 1.5, 2, 2.5, 3, 3.5, 4]
+    # borders between colors: 1 = white (no tree), 2 = green (tree), 3 = red (burning), 4 = black (burnt)
+    # 4 colors need 5 borders
+    bounds=[0.5, 1.5, 2.5, 3.5, 4.5]
     norm = colors.BoundaryNorm(bounds, cmap.N)
     
     ims = []
@@ -177,7 +179,9 @@ prob = 0.47
 def animate_fire(size, prob):
     # make a color map of fixed colors
     cmap = colors.ListedColormap(['white', 'green', 'red', 'black'])
-    bounds=[1, 1.5, 2, 2.5, 3, 3.5, 4]
+    # borders between colors: 1 = white (no tree), 2 = green (tree), 3 = red (burning), 4 = black (burnt)
+    # 4 colors need 5 borders
+    bounds=[0.5, 1.5, 2.5, 3.5, 4.5]
     norm = colors.BoundaryNorm(bounds, cmap.N)
     
     #set a figure
