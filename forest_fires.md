@@ -1,25 +1,14 @@
-### Task 1
-- Write a program to study percolation on a square lattice of an arbitrary size N × N and occupying probability p. Draw the **square lattice** using a graphical tool. For your convenience, we provide you with a function (in C++) which you can use for this task. It is a simple program which generates an output image of the lattice in ppm format. You can download it from the course web page by clicking on the link latticeview.zip. Of course, feel free to write your own code or use any other visualization tool.
-### Task 2 - Forest fires
-Write the program for a simple model for forest fires. This can be used to check if a sample contains a spanning cluster (i.e. it percolates):
-- For a set of parameters N and p, create a square lattice, like in the previous task (representing the forest). Color the occupied sites with green (representing trees).
-- In the first time step burn all the trees in the **first row** (change the color to red).
-- In the next time step, burn all the trees neighbouring the burning trees (red ones) and burn out the previously burning trees (change their color to black).
-- Repeat the same until the fire stops.
-- Could you find a spanning cluster?
-- You can now measure the following quantities:
-    - **the shortest path**, i.e. the number of time steps that the fire needs to reach the other side (in the case the sample has spanning clusters).
-    - **the life time of the fire** defined as the total number of time steps needed before the fire stops.
-### Task 3 - Statistics
-Use the program of Task 2 to make statistics for the probability to find a spanning cluster (OPTIONAL: the shortest path and the life time of the fire) as described in the following:
-- For a given **N and p** make several measurements (e.g. 1000) using different seeds for the random number generator, and compute **the fraction of samples with percolative cluster**, **the average shortest path** (when percolation occurs), and **the time of the fire**.
-- Repeat the same for different values of p. Plot the results against p.
-- Change N and compare the results. (For each N you should obtain a curve.)
-- Find the value of **the threshold probability pc** for which the system changes its behaviour.
-Please consider the following points:
-    - You should use in principle **a high quality random generator**. However, for your purpose you may use drand48() (in C/C++).
-    - Choosing a site to be occupied with probability p can be simply done in the following way: generate a random number between 0 and 1 if it is smaller than p set the site as occupied.
-    - Put your results and comments in a brief report (preferably pdf) and submit it as described in the exercise 1.
+# Forest fires: task and results
+
+## Task
+
+Based on [Exercise 2](https://ethz.ch/content/dam/ethz/special-interest/baug/ifb/ifb-dam/homepage-IfB/Education/bsc_courses/bsc-intro-comphys/documents/ex02.pdf) from the ETH Zurich course "Introduction to Computational Physics" (autumn 2018). In short:
+
+1. Create an N × N grid where each cell contains a tree with probability p.
+2. Set the first row on fire. Let the fire spread to neighbouring trees until nothing burns. Check if the fire reached the last row.
+3. Repeat with many random forests and different values of p. Measure how often the fire crosses the forest, how fast the fire crosses, and how long the fire lasts. Find the threshold value of p.
+
+## Results
 
 ---
 
@@ -49,4 +38,4 @@ Output:
 L100t10p0.01.jpg
 fdata.csv
 
-![alt text](L100t10p0.01.jpg)
+![Results for a 100 × 100 forest](original_outputs/L100t10p0.01.jpg)
