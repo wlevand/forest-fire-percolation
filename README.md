@@ -29,7 +29,11 @@ uv run animation_forest.py
 python3 -m venv .venv
 source .venv/bin/activate
 python3 -m pip install -r requirements.txt
-python3 animation_forest.py
 ```
 
+## Quick start
+
+```bash
+python3 animation_forest.py
+```
 The script runs for about a minute. The mp4 and gif are saved in `output/`.
